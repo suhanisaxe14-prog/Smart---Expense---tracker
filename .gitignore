@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.streamlit/
+users.csv
+expenses.csv
+userdata.json
